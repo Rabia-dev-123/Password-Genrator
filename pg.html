@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css ">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
+     <link rel="stylesheet" href="jquery-ui-1.14.1/jquery-ui.css">
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Password Gerator</title>
+    <link rel="stylesheet" href="pg.css">
+</head>
+<body>
+     <div class="container">
+        <div class="internal-info">
+            <h1>Genrate Password</h1>
+            <h2 class="Genrate Password"> <span class="gpass"></span></h2>
+            <label class="password-length" for="lenght">Password Lenght : 
+            </label>
+            <input type="number" id="lenght">
+            <ul class="options">
+                <li>
+                            <label >
+                    <input class="Upperletter" type="checkbox"  value="Checked">
+                 Include Uppercase Letters
+                </label>
+               </li>
+               <li>
+                            <label >
+                    <input class="Lowercase" type="checkbox" value= "Checked" >
+                                   Include Lowercase Letters
+
+                </label>
+               </li>
+               <li>
+                            <label>
+                    <input class="number" type="checkbox"  value="Checked">
+Include Numbers
+                </label>
+               </li>
+               <li>
+                            <label >
+                    <input class="Symbol" type="checkbox" value="Checked">
+                  Include Symbols
+                </label>
+               </li>
+            </ul>
+        </div>
+             <div id="result"></div>
+
+        <button class="button">Genrate Password</button>
+       
+     </div>
+
+    <script src="pg.js"></script>
+   
+</body>
+</html>
